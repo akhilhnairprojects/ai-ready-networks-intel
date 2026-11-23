@@ -1,77 +1,77 @@
 {
-  "generated_at": "2026-11-16T14:59:11.990740+00:00",
+  "generated_at": "2026-11-23T17:31:32.701600+00:00",
   "rows": [
     {
       "name": "Cisco",
       "maturity": 5,
       "position": "Broadest AI-networking portfolio; Ethernet + Silicon One.",
-      "key_message": "Cisco lifts annual revenue forecast on strong AI networking demand - Reuters",
-      "last_move": "Thu, 12 Nov 2026 23:18:33 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcDgteG5IeXZjU1k1UDdhbFkyZlVCaHI1d0pPdGp2elFReVRRclN6dWhTM2NuSUk3cGdUSnRRU2c4aWpCcS14blFsN3hLTTNCSktQbXpTUVgxRjVJV1R1YldHdEVYMXJvVHg3TzJiOXhEM0owM08ySlI1bmNkMG5GQXhnQl9iVExNWlN1Z0ZweFk3YldGWDltNFpnekdDZWpVcTJ3QTFlUUxNWXlLX0NjLUhvTjRtNzlrYnlXdXJiTmc?oc=5",
-      "retrieved_at": "2026-11-16T14:59:08.752735+00:00"
+      "key_message": "Ciena vs. Cisco: Which Optical Networking Stock is the Better Buy? - TradingView",
+      "last_move": "Mon, 23 Nov 2026 13:03:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWTR2eTFGTldYS2dZRVd4R3hxeVZPRnN4ZzdfdzljZDhCcF8zeGt1djBoMnE2N2FtRW9RVDJoQnV5OFotdzRESnN3Z01BeHl1YVZqZ1ZaRUk2UU0ySzVrcUhYTjBvaXpTLXYtSzFiRU1odzNaUGVab2o4eENBOGJzOTduNXVueGpES216UmxuanFFUGMxbXBmLUpQa3BqemVKd0dnSlFfN1pMcG1qNThlSXZ4VG8wR0ZkS3A4?oc=5",
+      "retrieved_at": "2026-11-23T17:31:30.322577+00:00"
     },
     {
       "name": "Juniper Networks",
       "maturity": 5,
       "position": "AI-native ops (Mist) and strong data-center fabric.",
-      "key_message": "Former Cisco networking EVP joins board at AI network startup Aria - SDxCentral",
-      "last_move": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY2JsTHpOOWxXLW5lZWswOW5jaHhreWdNTWlkd3RNbWxxYldzMFROUUFRUzVJajRqQmZCLXFpcU5OaGUtdUpJaFIzaFpncXBkaEdEQjZ0aFU5X1d3ZGE3LTFSTnlRY2g5MnRIUTljNW13RnFBWVZKcmFxM0t5S0JLRUl1VUxfS2dhWEgyQWw3eDY4SmNleEhOYkVoY3pqejVf?oc=5",
-      "retrieved_at": "2026-11-16T14:59:09.231979+00:00"
+      "key_message": "How the Juniper Networks Deal is Paying Off for HPE - Futuriom",
+      "last_move": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQTlwZlU4c21WMGZlekowU2d6N1RIRUdjYzJoeGcySFFxRms3Q1ZZcXZoNG90QmxyTjlGZVJGaUtvUEFkLWNxcFhmNk5kUlY1d2RMZlQzelNxV3VoTzY3Vi1XM2h0ZlNwS21Zd2tmSGZ5MHY3VndSUWdXTldObkNTQlVFbHdtdFE4TFBDZDZuX1lLYlA1aHBicWUyOFgwODQ?oc=5",
+      "retrieved_at": "2026-11-23T17:31:30.671794+00:00"
     },
     {
       "name": "Lumen",
       "maturity": 3,
       "position": "Low-latency AI transport; network-as-a-service push.",
-      "key_message": "AI infrastructure: scaling the network AI depends on - Lumen Technologies",
-      "last_move": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmUEwzTzVJNURkYTZLWHBQeHd6ZEt4SjNNSnRDMGVvcG9pQ0tIMFM3RnY0TEozeGcxclJQTjRDLThPaGRmdUMtV0pGWTRWM281Z20tLVdIMnhId25UNno5M2NtbFpUM3ZQTkE?oc=5",
-      "retrieved_at": "2026-11-16T14:59:09.600030+00:00"
+      "key_message": "Lumen and Microsoft expand collaboration to co-sell enterprise AI-ready networks - Microsoft Source",
+      "last_move": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3FNSGwyLVlBeXJWZHR3MG1sWklORnp0RE0tYW5YM1E4elBvSkQwcXllZllNT2dsN3pUR244anVjSmhFVjVYbTJxUGpiNzhPRkpjS1hQLUk0d2VOcjk0UWRMZ3R1cEo0S1VGbkJFOEZ5VTc0ckxEZW5mZnNoVXgwY2pWSkFFdmlVQjZ2X0RGbEM0VC1VUTIzbG5YRjQtOFRyWHhjNWU0Q3NVUGl3VDN1RUQ2Ni1rRHNacTVhMkVsRTkycTRz?oc=5",
+      "retrieved_at": "2026-11-23T17:31:30.995256+00:00"
     },
     {
       "name": "AT&T",
       "maturity": 3,
       "position": "Enterprise connectivity scale; measured AI messaging.",
-      "key_message": "Suspect arrested in connection to explosive device found at Peoria, Illinois ethanol plant: police - CBS News",
-      "last_move": "Mon, 16 Nov 2026 14:09:00 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTVMzWnFIZlN0UUsyd0pUcXk5Uk93Y2JBNlVqNktaOWVNVThLTGNINWZXYXEzaWtrSUwzY2Vrc28yNlU3NVo1bklra3BpdldhaFRLeWZOcEN4bGo4ajNEc2xVckhIX0c5azBNZ1N5R1JUSlRvak41RFlyb1BRbUs4d2trM1RxMDNRSzR3bm4walA?oc=5",
-      "retrieved_at": "2026-11-16T14:59:10.434160+00:00"
+      "key_message": "Turnovers, penalties, time management: Ravens are NFL's best at beating themselves - ESPN",
+      "last_move": "Mon, 23 Nov 2026 17:00:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNUJnUWE5bjM0NEhabnBySlJ6SDBrelEyMWltMGpGZEVld29iWUFUcDY2dnhXTWRrSUpGS2JUZWpNVkwzaTU1ZTRyNDRGeUVUNHJDcVVnWVBjRllpdFZIRm9wNlZab3llTVdZM3lZMDNNNnV5Y0FWcXhJSGZWT0h6N1ZtdGdTVXIxWDNLcjF3?oc=5",
+      "retrieved_at": "2026-11-23T17:31:31.447181+00:00"
     },
     {
       "name": "Verizon Business",
       "maturity": 3,
       "position": "Private networks and edge; growing AI narrative.",
-      "key_message": "Verizon Business lights up private 5G across Thames Freeport - Fierce Network",
-      "last_move": "Tue, 10 Nov 2026 14:01:05 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNnJiMUkyMlBJV2JpU2s1M3lOTnJWbWx1eDRNS1NtMzJxTlFES2NZVTQ2N0dzNU40ZTEydXNvaDV2Sjc1RXVyQ0RCVU5PSkt0UGxsOUJyaHBUMFZzSXFsUWZwWEhaUVJXcEdkVGxXeGsyVGNEYWFIUHdTZGFhRHE4R3NlX2NMcnZWUGZ4VWg5MGQ1MUQ4amFfMm9DSFgtZw?oc=5",
-      "retrieved_at": "2026-11-16T14:59:10.834433+00:00"
+      "key_message": "How Verizon Business is wooing an indirect channel for its AI-re-defined network - diginomica",
+      "last_move": "Thu, 09 Jul 2026 07:00:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFlEaU1GLWxRbklrOGJtRXJ6T0ZvNFVhcnZ4Zm4tMkNvWkxiTnlqSWlmZndFT3VZQnJ4MmoyTFNfTHFBTEJQOThaa3FnZ1ZhUFNTMVU2YkYwQmJyWXFhdVcwd0dTeTZIb2xXT0JXaWJoMTZnaThyamJWa1plNDNmbUYzWGNmVWpBSktmSlpNbGhkVUZ5QUxpUg?oc=5",
+      "retrieved_at": "2026-11-23T17:31:31.751494+00:00"
     },
     {
       "name": "NTT DATA",
       "maturity": 3,
       "position": "Global data-center footprint; systems-integration led.",
-      "key_message": "Without the network, there’s no sustainability, security or AI - NTT Data",
-      "last_move": "Thu, 12 Nov 2026 09:14:24 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0ExUFFrSGhnUkZpbTlxcDNSQ0xYSWx1dWt1eWFKSWo5ZGN2bnp0RmRMVkpnZkdsb25JbWZyT0hGcXZWellmLWpmakVQXzJlMlZaU1BlNTlpYlpudWZhTS1NTmMxQld2Zjd5RnkxYk9PVlhqYVVLQ1BJSUM1MF9lRWt0VE1mSmcxVjhCNzZ2eHV1aDBsVHk2ODJqZmZjV3MwXzZERy1B?oc=5",
-      "retrieved_at": "2026-11-16T14:59:11.179748+00:00"
+      "key_message": "",
+      "last_move": "",
+      "source_url": "https://news.google.com/rss/search?q=NTT+DATA+AI+network&hl=en-US&gl=US&ceid=US:en",
+      "retrieved_at": "2026-11-23T17:31:32.073908+00:00"
     },
     {
       "name": "Orange Business",
       "maturity": 2,
       "position": "European strength; early AI-networking positioning.",
-      "key_message": "Orange walks AI tightrope to capture 'hundreds of mil' in value - Light Reading",
-      "last_move": "Thu, 12 Nov 2026 07:21:08 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3BTcXRseEhqY2ttV2ZaYXhvSVZ5YUVOS3VWM3ozWTBZT3dETGRsRUw2MEVsZkNJbnFReHJmb3k3ckV5WnpSMV9nX2hCdjNQYzhxTGQ0ZnFpUmtqbmFmOEk0ZktEYkNsM0N5eUtIWEZ5OTNYYzRaUFB2V3dfT3lPV0doc2NXSGJxQ2lKVzNxYm4zbXdkSURZYzhDckx2RkRzUlRsMzZ2aUhUbExmcFdJ?oc=5",
-      "retrieved_at": "2026-11-16T14:59:11.562365+00:00"
+      "key_message": "Orange sets out agentic AI-ready networking architecture future - Computer Weekly",
+      "last_move": "Mon, 23 Nov 2026 11:14:26 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQem9kQ1V3a0pjNWZkNGpMZXhrMDZjYnVzNG9MajRyMzRyUk01ODM5ckNFSUNNdDVaZ0JNUDNvNS1xb0lFUXo2WEZlLVg4Wk5rclRpM1REd09VdzRXV2V5V0pGZFo1RjVZZmZscXZIQ09jUGtZX2tYZ0dxd2tMSDd2QUFIS2pnLTg0UVNPUjg5YkV4VjVUVmNRdjRsZk50SmlpZzlVTjQ5MkxSMERxX3c?oc=5",
+      "retrieved_at": "2026-11-23T17:31:32.343418+00:00"
     },
     {
       "name": "Tata Communications",
       "maturity": 2,
       "position": "Global neutral transport; subsea + emerging markets = white space.",
-      "key_message": "India's Tata Communications to spend $450 million on AI connectivity infrastructure - Reuters",
-      "last_move": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWkFzTTI0b0otQXlyRGllcFhzUTY0c1RJcUJCX2R6aF9UUUt5VXd2UzFwdlBsN21ld1Y0Q05uWEFEMlhJbWtDTDFrTU80MjBCR2RLbzRtUlNaMDExYkJfYllhNXk3bVJCamxXM3p5ZEIwOHduMEQ5aTFDV1o5d0VIOVFqeWo0bGUzdWE0b2dCTUNZR2NoNlVHSUtJTEhkUlhxeUtJM3lKWnNsdmNuTTl3bHFPVWh3Q183NlR0NFNjaTI1V25KMmNYdTQtczlaNkk?oc=5",
-      "retrieved_at": "2026-11-16T14:59:11.990581+00:00"
+      "key_message": "Tata Communications to invest $450 million in India’s AI network - Indian Television Dot Com",
+      "last_move": "Fri, 20 Nov 2026 06:11:42 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUl2OGRYZzUxUFlfbk1Nc1FyUUJRaDVidHZ5ODhXX25nbURGOVR4eENuV09ROWthcFRmSWxmZUVZSDRTcndVSnVCVDVmRHZvMkZoSmFYOWtPZlpxQktndmt1YkM4c2FnZFJZLV9NT2tvX1NSYzg4VzQxTWd0aFNkdzcwT3hjQ29Gak1aS1pxN0U3ZVlEekJ3QW5MN0g?oc=5",
+      "retrieved_at": "2026-11-23T17:31:32.701475+00:00"
     }
   ]
 }
