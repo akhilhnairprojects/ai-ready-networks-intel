@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-07T18:37:49.605341+00:00",
+  "generated_at": "2026-12-15T00:45:15.390597+00:00",
   "rows": [
     {
       "name": "Cisco",
       "maturity": 5,
       "position": "Broadest AI-networking portfolio; Ethernet + Silicon One.",
-      "key_message": "From racked to ready: Engineering AI factories that prove their performance - Cisco Blogs",
-      "last_move": "Tue, 01 Dec 2026 16:05:17 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORk1wNVdvSjYzOURFWlZGazhzSnhPZnk0NzJhVkdsdjB6N1dKR2o4Qk5qRUFTMlZCVDdBWFJ0NF91MFJDUXV0RGxBUXpGR25OSW9oUHhKSTJDSmx6bk9qeV9NdmpDU0ozYzRqRHRKa25hY1FwVzdJTTlobEpxVXhHOEs3ZE00SWpnSmRwMXZ5eElxVWhxMnZ6ZWtKd0FMODdGN283Ul95Ry01UjFzcGc?oc=5",
-      "retrieved_at": "2026-12-07T18:37:46.101325+00:00"
+      "key_message": "Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades - Nasdaq",
+      "last_move": "Mon, 14 Dec 2026 19:12:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWFBbXBGWjdsNllIOWYxT083TDRaYlFFbE53TEg1U19xS0s0TEZxOXJnVnU1WVRhZkcwQjlYQTJlQ1dXUjlBam5rSGJleXlfQ1ZoUUtPWWRoUkRRbXFtZmlaeDVRbEExR1BieVdVZkFMZ2tlU2RnWUtpQ25HTnhrdVFqSWlJZUdzZV9JaDBNamtoOWEwT2tzRGNQSElfdlJucXpmZWVhaHExb0E2M2lYTGpQaHlfUnhKbFNadnRn?oc=5",
+      "retrieved_at": "2026-12-15T00:45:11.740853+00:00"
     },
     {
       "name": "Juniper Networks",
       "maturity": 5,
       "position": "AI-native ops (Mist) and strong data-center fabric.",
-      "key_message": "How the Juniper Networks Deal is Paying Off for HPE - Futuriom",
-      "last_move": "Tue, 08 Sep 2026 07:00:00 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQTlwZlU4c21WMGZlekowU2d6N1RIRUdjYzJoeGcySFFxRms3Q1ZZcXZoNG90QmxyTjlGZVJGaUtvUEFkLWNxcFhmNk5kUlY1d2RMZlQzelNxV3VoTzY3Vi1XM2h0ZlNwS21Zd2tmSGZ5MHY3VndSUWdXTldObkNTQlVFbHdtdFE4TFBDZDZuX1lLYlA1aHBicWUyOFgwODQ?oc=5",
-      "retrieved_at": "2026-12-07T18:37:46.593799+00:00"
+      "key_message": "Can Rising AI-Driven Networking Demand Help HPE Stock Move Higher? - TradingView",
+      "last_move": "Mon, 14 Dec 2026 14:20:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMEFNbzRoWDBJRVBuZS1QQWhWc0ZubDhocmtTVFdWRHpRQUdxcWZJTTlpeVRCcXptZkxNcmhvazdkS3RfTUNscTA4WlFaTlRzaUtyejNmWmtNcWxLSUxoT0tKU0ZfSnVwb0k2QXZFc3k4REJtWnA4YVZPS01uYVdaejBCYkZsZC1udmNTUVRJWHFHY1lNRzQwWE9sQ0dEMklDZ2stR0N5ZERnUGFTRENVVk53ZGo4ZGpFV2wzdzNR?oc=5",
+      "retrieved_at": "2026-12-15T00:45:12.222836+00:00"
     },
     {
       "name": "Lumen",
@@ -26,25 +26,25 @@
       "key_message": "Lumen and Microsoft expand collaboration to co-sell enterprise AI-ready networks - Microsoft Source",
       "last_move": "Mon, 02 Nov 2026 08:00:00 GMT",
       "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb3FNSGwyLVlBeXJWZHR3MG1sWklORnp0RE0tYW5YM1E4elBvSkQwcXllZllNT2dsN3pUR244anVjSmhFVjVYbTJxUGpiNzhPRkpjS1hQLUk0d2VOcjk0UWRMZ3R1cEo0S1VGbkJFOEZ5VTc0ckxEZW5mZnNoVXgwY2pWSkFFdmlVQjZ2X0RGbEM0VC1VUTIzbG5YRjQtOFRyWHhjNWU0Q3NVUGl3VDN1RUQ2Ni1rRHNacTVhMkVsRTkycTRz?oc=5",
-      "retrieved_at": "2026-12-07T18:37:47.064387+00:00"
+      "retrieved_at": "2026-12-15T00:45:12.694437+00:00"
     },
     {
       "name": "AT&T",
       "maturity": 3,
       "position": "Enterprise connectivity scale; measured AI messaging.",
-      "key_message": "Michael Penix Jr. (shoulder) is already out for Week 14 at Browns - NBC Sports",
-      "last_move": "Mon, 07 Dec 2026 17:54:33 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWWNGMnkxeFNPYnM3ZGdRSVpXTzJsMHB5MHNJdUljSUVnNldPbWxMZ2Q0N0NyRmNRNi0wUHRmTk1XRkpKeEZCQU45YTc2OEtJdm1UM20tVWV5U20wVHhKLWxXbm54QU1abzg2Z0FkckpCNUhrbTR1MTB5S21VejJDeVlaS1JSbk5KLUlEbnF6LUxqUHVlZEpXcGRicVNuZjlsTW9OLTNGWnptSUlEd2hXYk9laUNhMG0tektiTXhtdXZzZw?oc=5",
-      "retrieved_at": "2026-12-07T18:37:47.571383+00:00"
+      "key_message": "Hawks' Jalen Johnson out at least 2 weeks with left ankle sprain - ESPN",
+      "last_move": "Mon, 14 Dec 2026 23:42:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWJrc3c2WEZlbjkwNUd2YjZwcEN1TUxhZnQ2by1uZEwyTEhvV283enN6TGlwbl9DcjN1N2Z0Y3hqTmQtYkxtOTBqb0l2THplclJWVl9yNGFrOTlEcWNlbjlhcTZXMzRwak82bzBTUFVTU21ZQ2NCVjg4ZWR1Y190ci1xOGh6anJhaUh5dElZRWhBRHZ6dlE?oc=5",
+      "retrieved_at": "2026-12-15T00:45:13.440543+00:00"
     },
     {
       "name": "Verizon Business",
       "maturity": 3,
       "position": "Private networks and edge; growing AI narrative.",
-      "key_message": "How Verizon Business is wooing an indirect channel for its AI-re-defined network - diginomica",
-      "last_move": "Thu, 09 Jul 2026 07:00:00 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFlEaU1GLWxRbklrOGJtRXJ6T0ZvNFVhcnZ4Zm4tMkNvWkxiTnlqSWlmZndFT3VZQnJ4MmoyTFNfTHFBTEJQOThaa3FnZ1ZhUFNTMVU2YkYwQmJyWXFhdVcwd0dTeTZIb2xXT0JXaWJoMTZnaThyamJWa1plNDNmbUYzWGNmVWpBSktmSlpNbGhkVUZ5QUxpUg?oc=5",
-      "retrieved_at": "2026-12-07T18:37:48.075220+00:00"
+      "key_message": "Verizon vs. Arista: Which Networking Stock is the Better Buy Now? - The Globe and Mail",
+      "last_move": "Thu, 10 Dec 2026 16:26:58 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLURpbktQX2lMVzNYYVE5cUZsMWpBdUNLaUNjMzcxaWE0aVJmRVNLRTRPaEstdWlTRW5lOHJHWndCSVp6YmRSN2htc3ZUeVlta25EdzZPWHo5RTJvZ2tmZW1id1RWOXY5ZmN4OTB0TndRMWI3ZmkxTUFBWGhQQ0xhR1cwcU5Tdl95TnRmMVBrY2hvcTdValk2eE5xRnRWakFkaDVTLXFqVkl0RDBEcmd2NmhSelNMVFdVeTFOOVhHX1cxNjQzVEF0T0dCYlZ1QnE5Zk1KMl9PdzdUbVZMNlo2bw?oc=5",
+      "retrieved_at": "2026-12-15T00:45:13.919335+00:00"
     },
     {
       "name": "NTT DATA",
@@ -53,25 +53,25 @@
       "key_message": "Is your campus network ready for AI? Here’s why you need Wi-Fi 7 - NTT Data",
       "last_move": "Mon, 07 Dec 2026 12:05:00 GMT",
       "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYWpkWVZWblNxUkt6QzhUMk91RlFCOXBOeGxxWE4zeVpONGtKOXdxeklJb3psMUVuaTF1WFhPSjVuU1M2M0lIYTJ6TERUNHk1OUlBYTZiUlFRUzZkNmpQTzZtcnJPR0llM2lvRlpFUG9GWUJPQjFQX1BhVEh1QXlsY0dRTnExWkR3ZkhEaEpJdXh2LXhzbG5sdTRMMGN3MkxDS3ZJVU92bmFQUQ?oc=5",
-      "retrieved_at": "2026-12-07T18:37:48.626226+00:00"
+      "retrieved_at": "2026-12-15T00:45:14.425981+00:00"
     },
     {
       "name": "Orange Business",
       "maturity": 2,
       "position": "European strength; early AI-networking positioning.",
-      "key_message": "Orange sets out agentic AI-ready networking architecture future - Computer Weekly",
-      "last_move": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQem9kQ1V3a0pjNWZkNGpMZXhrMDZjYnVzNG9MajRyMzRyUk01ODM5ckNFSUNNdDVaZ0JNUDNvNS1xb0lFUXo2WEZlLVg4Wk5rclRpM1REd09VdzRXV2V5V0pGZFo1RjVZZmZscXZIQ09jUGtZX2tYZ0dxd2tMSDd2QUFIS2pnLTg0UVNPUjg5YkV4VjVUVmNRdjRsZk50SmlpZzlVTjQ5MkxSMERxX3c?oc=5",
-      "retrieved_at": "2026-12-07T18:37:49.104528+00:00"
+      "key_message": "AI: Accelerating the need for post-quantum cryptography - Orange Business",
+      "last_move": "Thu, 10 Dec 2026 13:34:19 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeEE0SFAzSlMwOFBKNDdjMzRxUnFqLW1fTUxkOU1sTjJNYW82b2JTZEhqZS10YjJCbnI1N0g2ZVRQdGh1LUFRemN6UldnQlZWdUluSmFIWjZKdm5MbGUzRnZSU01pYnhFbWJGS2xYZmRCOUt3YU1WQWRHQWJkNWxZUTFZR0pfQnlEc19uQldvakFTZ2FXVGpkbEhWUXJKS2lZcTJGMVRORGNrQQ?oc=5",
+      "retrieved_at": "2026-12-15T00:45:14.842651+00:00"
     },
     {
       "name": "Tata Communications",
       "maturity": 2,
       "position": "Global neutral transport; subsea + emerging markets = white space.",
-      "key_message": "Tata Communications invests $450m to power India’s AI - Technology Magazine",
-      "last_move": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN2d1MlVIZ3JMLVFTdmE5R1pERnNkejBsMmtiYk9jMGRETXhHOXVQalFyR2F3b1l1VXFOOG1LcUlFS3RjWDY3Ym04NnFkUThmVmR3eHlKNlRDMlYzQzZQOUtQOXl2T3NoajREcGZKaEx3Q094ckZWOFAxRjQ1M3IweXQ5LU9JUUtyUnBFVU1jd08?oc=5",
-      "retrieved_at": "2026-12-07T18:37:49.605179+00:00"
+      "key_message": "From the circuit to the boardroom: What the network behind F1 can teach enterprises about AI - The Business Times",
+      "last_move": "Tue, 08 Dec 2026 21:50:00 GMT",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWh0bEJxZjRqQmtQOHNOUVVDNElWUDdlMG5fRVJVYnNvTUI5QmZzcHQ5YlVZalRULW1lS0VjdFZycllqVlVYR002NjNjQklKRGlnVmhtaVR0SC1hYS1sZzhSa21uazRjUmNTY0JsWWdTbURTdFF0Y2JJXzhqNDZiOGdRY1Y3TmU3Uzd3WmtuWmlFNmVpdHhpQjNlZ1FLcl9PeERhRjhZU0wwbW1MdTVISy04eVh6TXNVTXpfbDdrTXJqWllqd0hZ?oc=5",
+      "retrieved_at": "2026-12-15T00:45:15.390448+00:00"
     }
   ]
 }
